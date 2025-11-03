@@ -1,0 +1,224 @@
+type: collection.insomnia.rest/5.0
+name: Loja Spricio
+meta:
+  id: wrk_d59803c3b3b94d8a93d4a2d113212507
+  created: 1761562501919
+  modified: 1761581627033
+  description: ""
+collection:
+  - name: Produtos
+    meta:
+      id: fld_0666608bd11c48cf94428b26a53bf42d
+      created: 1761583780800
+      modified: 1761583832019
+      sortKey: -1761583781200
+      description: ""
+    children:
+      - url: http://localhost:8081/produtos/1
+        name: Select por ID
+        meta:
+          id: req_c22f034752184d82b496f0103f9b4a39
+          created: 1761562525069
+          modified: 1761583846083
+          isPrivate: false
+          description: ""
+          sortKey: -1761583846026
+        method: GET
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"descricao": "tom",
+            	"valor": 7.99
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.0
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: ""
+        name: Select Todos
+        meta:
+          id: req_3295b39e89074c1d92ec5f6ae4dd8e21
+          created: 1761564728405
+          modified: 1761583852693
+          isPrivate: false
+          description: ""
+          sortKey: -1761583846126
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: ""
+        name: Delete
+        meta:
+          id: req_94074213b2524f2590abbed34c7a1e5c
+          created: 1761581442071
+          modified: 1761583860917
+          isPrivate: false
+          description: ""
+          sortKey: -1761583846526
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: ""
+        name: Novo registro
+        meta:
+          id: req_cffe3178abca4f2eafa7acd90595cca0
+          created: 1761581466248
+          modified: 1761583859128
+          isPrivate: false
+          description: ""
+          sortKey: -1761583846426
+        method: POST
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: ""
+        name: Atualiza registro parcial
+        meta:
+          id: req_7838564b31334b5682755893a4aa9ee4
+          created: 1761581502393
+          modified: 1761583855037
+          isPrivate: false
+          description: ""
+          sortKey: -1761583846226
+        method: PATCH
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: ""
+        name: Atualiza registro total
+        meta:
+          id: req_9af6c64bb29d4cbdb29a24365a494035
+          created: 1761581554862
+          modified: 1761583857142
+          isPrivate: false
+          description: ""
+          sortKey: -1761583846326
+        method: PUT
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Cliente
+    meta:
+      id: fld_6b4fd648f3ab43b3be5f755b955c5e42
+      created: 1761583872753
+      modified: 1761583872753
+      sortKey: -1761583872753
+      description: ""
+    children:
+      - url: http://localhost:8081/clientes
+        name: Buscar cliente
+        meta:
+          id: req_78fceb9fca9740359a81b3c4fa05757d
+          created: 1762168798230
+          modified: 1762168968730
+          isPrivate: false
+          description: ""
+          sortKey: -1762168798230
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8081/clientes
+        name: Criar cliente
+        meta:
+          id: req_f3afef1f86a9450a98fc880dcc5a51f5
+          created: 1762168842133
+          modified: 1762169552566
+          isPrivate: false
+          description: ""
+          sortKey: -1762168842133
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome": " Luisa Bazan" , 	
+            	"cpf": 45567392842
+            	
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_fd122d03c33129b8d86205d4555b47be4a3b87fc
+    created: 1761562501940
+    modified: 1761562501940
+environments:
+  name: Base Environment
+  meta:
+    id: env_fd122d03c33129b8d86205d4555b47be4a3b87fc
+    created: 1761562501930
+    modified: 1761562501930
+    isPrivate: false
